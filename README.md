@@ -19,7 +19,7 @@ To run, use, or implement this project, you **MUST** obtain explicit permission 
 If you wish to use this project, please contact the author to request permission and obtain the necessary credentials/authorization.
 
 **Contact:** Harshith S  
-*(Add your contact method here, e.g., email or LinkedIn)*
+*(8431270367,info.harshiths@gmail.com)*
 
 ---
 *By downloading or cloning this repository, you acknowledge that you have read this notice and agree not to use the content without the author's permission.*
