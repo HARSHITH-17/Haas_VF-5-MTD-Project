@@ -1,0 +1,195 @@
+<?xml version="1.0" ?>
+<!-- *******************************************************************--> 
+<!-- Machine Tool Manufacturer        : Haas Automation                 -->  
+<!-- Machine Tool Model               : Haas VF-5                       -->  
+<!-- Machine Tool Type                : 5-Axis Mill                     -->  
+<!-- Machine Tool Configuration       : 5-Axis Table-Table              -->
+<!-- Linear Axis Limits               : Xmin 0          Xmax 1270       -->
+<!--                                  : Ymin 0          Ymax 660        -->
+<!--                                  : Zmin 0          Zmax 635        -->
+<!-- Rotary Axial Limits              : Amin -120       Amax +120       -->
+<!--                                  : Bmin -          Bmax +          -->
+<!--                                  : Cmin -360       Cmax +360       -->
+<!-- Component Tolerance              : 0.025, 0.05, 0.25               -->
+<!-- *******************************************************************--> 
+
+<!--                        Who       : Harshith S                      -->
+<!--                        When      : 15.12.2025                      -->
+<!--                        Checked By: Name of Colleague               -->
+<!--                        Checked   : Date Checked                    -->
+<!--                        Revision  : 1.002                           -->
+
+<!-- *******************************************************************--> 
+<!-- Haas_VF-5 -->
+<machine xmlns="x-schema:PowermillMachineTool" POST="pmpMultiaxis.*">
+
+<!-- Where things are attached to the machine -->
+<table_attach_point PART="table" X="0" Y="0" Z="0"/>
+<head_attach_point PART="head" X="0" Y="0" Z="523.827" I="0" J="0" K="1"/>
+
+<!-- The static parts - Base and enclosure stay fixed -->
+<machine_part>
+    <model_list>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Base.dmt"/>
+            <rgb R="73" G="73" B="73" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/ATC.dmt"/>
+            <rgb R="105" G="105" B="105" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Chip_Remover.dmt"/>
+            <rgb R="100" G="100" B="100" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Enclosure.dmt"/>
+            <rgb R="198" G="198" B="198" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Tool_Changer.dmt"/>
+            <rgb R="105" G="105" B="105" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Monitor.dmt"/>
+            <rgb R="43" G="43" B="43" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Logo05.dmt"/>
+            <rgb R="180" G="58" B="62" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Door01.dmt"/>
+            <rgb R="92" G="92" B="92" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Door02.dmt"/>
+            <rgb R="92" G="92" B="92" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/A-axis_table.dmt"/>
+            <rgb R="226" G="228" B="227" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Logo03.dmt"/>
+            <rgb R="180" G="58" B="62" />
+        </dmt_file>
+        <dmt_file>
+            <path FILE="Haas_VF-5/Logo04.dmt"/>
+            <rgb R="180" G="58" B="62" />
+        </dmt_file>
+    </model_list>
+</machine_part>
+
+<!-- X Axis Assembly -->
+<machine_part>
+    <axis>
+        <!-- X-axis: 0 to 1270 mm (50 inches) -->
+        <control_info ADDRESS="X" VALUE="0" HOME="0" MIN="-635" MAX="635"/>
+        <!-- X moves right when positive -->
+        <simple_linear I="1" J="0" K="0"/>
+    </axis>
+    <model_list>
+        <dmt_file>
+            <path FILE="Haas_VF-5/X-Axis.dmt"/>
+            <rgb R="90" G="90" B="92" />
+        </dmt_file>
+    </model_list>
+    
+    <!-- Y Axis Assembly -->
+    <machine_part>
+        <axis>
+            <!-- Y-axis: 0 to 660 mm (26 inches) -->
+            <control_info ADDRESS="Y" VALUE="0" HOME="0" MIN="-330" MAX="330"/>
+            <!-- Y moves back when positive -->
+            <simple_linear I="0" J="1" K="0"/>
+        </axis>
+        <model_list>
+            <dmt_file>
+                <path FILE="Haas_VF-5/Y-Axis.dmt"/>
+                <rgb R="221" G="220" B="226" />
+            </dmt_file>
+        </model_list>
+        
+        <!-- A Axis (Tilt) Assembly -->
+        <machine_part>
+            <axis>
+                <!-- A-axis: -120 to +120 degrees (tilting) -->
+                <control_info ADDRESS="A" VALUE="0" HOME="0" MIN="-120" MAX="120"/>
+                <!-- A rotates around X axis -->
+                <simple_rotary X="0" Y="0" Z="0" I="1" J="0" K="0"/>
+            </axis>
+             <model_list>
+                <dmt_file>
+                    <path FILE="Haas_VF-5/A-Axis.dmt"/>
+                    <rgb R="149" G="166" B="182" />
+                </dmt_file>
+                <dmt_file>
+                    <path FILE="Haas_VF-5/Logo01.dmt"/>
+                    <rgb R="180" G="58" B="62" />
+                </dmt_file>
+                <dmt_file>
+                    <path FILE="Haas_VF-5/Logo02.dmt"/>
+                    <rgb R="180" G="58" B="62" />
+                </dmt_file>
+             </model_list>            
+            <!-- B Axis (Rotary) Assembly -->
+            <machine_part>
+                <axis>
+                    <!-- B-axis: -360 to +360 degrees (continuous rotation) -->
+                    <control_info ADDRESS="C" VALUE="0" HOME="0" MIN="-360" MAX="360"/>
+                    <!-- B rotates around Z axis -->
+                    <simple_rotary X="0" Y="0" Z="0" I="0" J="0" K="1"/>
+                </axis>
+                <model_list>
+                    <dmt_file>
+                        <path FILE="Haas_VF-5/B-Axis.dmt"/>
+                        <rgb R="103" G="106" B="111" />
+                    </dmt_file>
+                </model_list>
+                
+                <!-- Table -->
+                <machine_part NAME="table">
+                  <model_list>
+                   
+                  </model_list> 
+                    <!-- Table attachment point is defined at the top -->
+                </machine_part>
+            </machine_part>
+        </machine_part>
+    </machine_part>
+</machine_part>
+
+<!-- Z Axis Assembly -->
+<machine_part>
+    <axis>
+        <!-- Z-axis: 0 to 635 mm (25 inches) -->
+        <control_info ADDRESS="Z" VALUE="0" HOME="0" MIN="-437" MAX="0"/>
+        <!-- Z moves up when positive (spindle retracts) -->
+        <simple_linear I="0" J="0" K="1"/>
+    </axis>
+    
+    <!-- Head/Spindle -->
+    <machine_part NAME="head">
+        <model_list>
+            <dmt_file>
+                <path FILE="Haas_VF-5/Z-Axis.dmt"/>
+                <rgb R="53" G="53" B="53" />
+            </dmt_file>
+            <dmt_file>
+                <path FILE="Haas_VF-5/Spindle.dmt"/>
+                <rgb R="153" G="152" B="157" />
+            </dmt_file>
+            <dmt_file>
+                <path FILE="Haas_VF-5/Coolant.dmt"/>
+                <rgb R="98" G="98" B="98" />
+            </dmt_file>
+            <dmt_file>
+                <path FILE="Haas_VF-5/Coolant_Logo.dmt"/>
+                <rgb R="180" G="58" B="62" />
+            </dmt_file>
+        </model_list>
+    </machine_part>
+</machine_part>
+
+</machine>
