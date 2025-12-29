@@ -1,23 +1,25 @@
-# Haas VF-5 MTD Project
+# Haas VF-5 Machine Tool Definition (MTD) Project
 
-**⚠️ MTD MACHINE SIMULATION FILE**
+## Overview
+This repository contains the Machine Tool Definition (MTD) and associated 3D models for the **Haas VF-5 5-Axis Mill**. This project is designed for simulation and collision checking in CAM software.
 
-## ⛔ RESTRICTED ACCESS & USAGE WARNING
+## ⚠️ RESTRICTED ACCESS & USAGE WARNING ⚠️
 
-**PLEASE READ CAREFULLY BEFORE DOWNLOADING OR USING**
+**PLEASE READ CAREFULLY BEFORE DOWNLOADING OR USING:**
 
-This repository contains the Machine Tool Definition (MTD) files for the Haas VF-5 5-Axis Mill. While this project is publicly visible on GitHub for portfolio and demonstration purposes, **unauthorized use is strictly prohibited**.
+This project is publicly visible for portfolio and demonstration purposes only. 
 
-### 🔒 PERMISSION REQUIRED
-To download, run, or integrate these files into your simulation software, you **MUST** obtain explicit permission and an access credential from the author.
+**STRICTLY NO UNAUTHORIZED USE:**
+To run, use, or implement this project, you **MUST** obtain explicit permission and a **password/access key** from the author.
 
-**If you attempt to use these project files without contacting the author:**
-1. You represent that you are accessing them without authorization.
-2. You utilize them at your own legal risk.
+*   **Do not download** this project for commercial or personal use without prior consent.
+*   **Do not redistribute** any files found in this repository.
 
-### 📞 CONTACT FOR ACCESS
-To request permission and the necessary credentials/password to use this project, please interact with the owner of this repository directly.
+### How to Request Access
+If you wish to use this project, please contact the author to request permission and obtain the necessary credentials/authorization.
+
+**Contact:** Harshith S  
+*(Add your contact method here, e.g., email or LinkedIn)*
 
 ---
-**Author:** Harshith S
-**Model:** Haas VF-5 (5-Axis)
+*By downloading or cloning this repository, you acknowledge that you have read this notice and agree not to use the content without the author's permission.*

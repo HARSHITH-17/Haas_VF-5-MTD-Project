@@ -1,15 +1,4 @@
 <?xml version="1.0" ?>
-<!-- *******************************************************************-->
-<!-- WARNING: RESTRICTED ACCESS AND USAGE                               -->
-<!-- This project and its files are publicly visible for demonstration  -->
-<!-- purposes only.                                                     -->
-<!--                                                                    -->
-<!-- DOWNLOADING OR USING THESE FILES WITHOUT EXPLICIT PERMISSION FROM  -->
-<!-- THE AUTHOR IS PROHIBITED.                                          -->
-<!--                                                                    -->
-<!-- To obtain a password/permission to run or use this project, you    -->
-<!-- MUST contact the author directly.                                  -->
-<!-- *******************************************************************-->
 <!-- *******************************************************************--> 
 <!-- Machine Tool Manufacturer        : Haas Automation                 -->  
 <!-- Machine Tool Model               : Haas VF-5                       -->  
@@ -30,6 +19,12 @@
 <!--                        Checked   : Date Checked                    -->
 <!--                        Revision  : 1.002                           -->
 
+<!-- *******************************************************************--> 
+<!-- WARNING: RESTRICTED ACCESS                                     -->
+<!-- This project is for demonstration purposes only.                 -->
+<!-- You must obtain permission/password from the author before       -->
+<!-- using, downloading, or running this project.                     -->
+<!-- Contact: Harshith S                                              -->
 <!-- *******************************************************************--> 
 <!-- Haas_VF-5 -->
 <machine xmlns="x-schema:PowermillMachineTool" POST="pmpMultiaxis.*">
